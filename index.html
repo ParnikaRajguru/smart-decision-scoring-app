@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Decision Scoring System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Decision Scoring System</h1>
+    <p class="subtitle">Make informed decisions with weighted factor analysis</p>
+
+    <!-- Factor Weights -->
+    <div class="card">
+      <h2>Factor Weights (1–5)</h2>
+      <p class="hint-text">
+        💡 Higher weight means this factor matters more in the final decision.
+      </p>
+
+      <div class="weight-item">
+        <span class="weight-label">Price</span>
+        <div class="slider-container">
+          <input type="range" id="w-price" min="1" max="5" value="3">
+        </div>
+        <span class="weight-value" id="w-price-value">3</span>
+      </div>
+
+      <div class="weight-item">
+        <span class="weight-label">Quality</span>
+        <div class="slider-container">
+          <input type="range" id="w-quality" min="1" max="5" value="3">
+        </div>
+        <span class="weight-value" id="w-quality-value">3</span>
+      </div>
+
+      <div class="weight-item">
+        <span class="weight-label">Usability</span>
+        <div class="slider-container">
+          <input type="range" id="w-usability" min="1" max="5" value="3">
+        </div>
+        <span class="weight-value" id="w-usability-value">3</span>
+      </div>
+
+      <div class="weight-item">
+        <span class="weight-label">Durability</span>
+        <div class="slider-container">
+          <input type="range" id="w-durability" min="1" max="5" value="3">
+        </div>
+        <span class="weight-value" id="w-durability-value">3</span>
+      </div>
+
+      <div class="weight-item">
+        <span class="weight-label">Aesthetic</span>
+        <div class="slider-container">
+          <input type="range" id="w-aesthetic" min="1" max="5" value="3">
+        </div>
+        <span class="weight-value" id="w-aesthetic-value">3</span>
+      </div>
+    </div>
+
+    <!-- Product Scores -->
+    <div class="card product-section">
+      <h2>Product Scores (1–10)</h2>
+      <div class="products-container">
+        <div class="product-card">
+          <h3>Product A</h3>
+          <div class="input-group">
+            <label>Price Score</label>
+            <input type="number" id="a-price" min="1" max="10" placeholder="1-10">
+          </div>
+          <div class="input-group">
+            <label>Quality Score</label>
+            <input type="number" id="a-quality" min="1" max="10" placeholder="1-10">
+          </div>
+          <div class="input-group">
+            <label>Usability Score</label>
+            <input type="number" id="a-usability" min="1" max="10" placeholder="1-10">
+          </div>
+          <div class="input-group">
+            <label>Durability Score</label>
+            <input type="number" id="a-durability" min="1" max="10" placeholder="1-10">
+          </div>
+          <div class="input-group">
+            <label>Aesthetic Score</label>
+            <input type="number" id="a-aesthetic" min="1" max="10" placeholder="1-10">
+          </div>
+        </div>
+
+        <div class="product-card">
+          <h3>Product B</h3>
+          <div class="input-group">
+            <label>Price Score</label>
+            <input type="number" id="b-price" min="1" max="10" placeholder="1-10">
+          </div>
+          <div class="input-group">
+            <label>Quality Score</label>
+            <input type="number" id="b-quality" min="1" max="10" placeholder="1-10">
+          </div>
+          <div class="input-group">
+            <label>Usability Score</label>
+            <input type="number" id="b-usability" min="1" max="10" placeholder="1-10">
+          </div>
+          <div class="input-group">
+            <label>Durability Score</label>
+            <input type="number" id="b-durability" min="1" max="10" placeholder="1-10">
+          </div>
+          <div class="input-group">
+            <label>Aesthetic Score</label>
+            <input type="number" id="b-aesthetic" min="1" max="10" placeholder="1-10">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Action Button -->
+    <button class="calculate-btn" id="calculateBtn">Calculate Best Product</button>
+
+    <!-- Result -->
+    <div class="result-card">
+      <h2>Result</h2>
+      <div id="result">Enter values and click calculate to see the recommendation</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
